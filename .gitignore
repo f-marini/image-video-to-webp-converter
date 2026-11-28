@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Converted output
+images/webp/
+videos/webp/
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(git config user.email)",
+      "PowerShell(git config --show-origin --get-all user.email)",
+      "PowerShell(git commit --amend --reset-author --no-edit)"
+    ]
+  }
+}
